@@ -1,0 +1,4 @@
+interface:
+  display_name: "Action Center 设计风格"
+  short_description: "复用灰白工作台、紧凑圆角控件、语义卡片与直接编辑的设计语言"
+  default_prompt: "使用 $action-center-style，按照 Action Center 的灰白紧凑风格设计当前页面，并保持现有业务流程。"
